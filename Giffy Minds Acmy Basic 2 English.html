@@ -1,0 +1,69 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Giffy Minds Academy Basic 2 English</title>
+<meta name="claude:search" content="A Basic 2 English computer-based quiz for Giffy Minds Academy. Learners answer five-option questions in practice or test mode and see scores and explanations.">
+<style>
+:root{--bg:#eef8fe;--card:#fff;--ink:#0d2150;--pink:#c2185b;--sky:#bfe6fb;--navy:#0d2150;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#081331;--card:#12214a;--ink:#eef6ff;--pink:#ff6fa5;--sky:#1d4470;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#081331;--card:#12214a;--ink:#eef6ff;--pink:#ff6fa5;--sky:#1d4470;color-scheme:dark}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Verdana,sans-serif}
+header{background:var(--navy);color:#fff;padding:14px;text-align:center;border-bottom:6px solid #e0246f}header b{font-size:1.2rem;display:block}
+main{max-width:640px;margin:auto;padding:14px}.c{background:var(--card);border-radius:12px;padding:16px;margin-bottom:12px}
+input,select,button{font:inherit;width:100%;padding:12px;margin:5px 0;border-radius:10px;border:2px solid var(--sky);background:var(--card);color:var(--ink)}
+button{cursor:pointer;text-align:left}.p{background:var(--navy);color:#fff;text-align:center}.sel{border-color:var(--pink);background:var(--sky)}
+.ok{border-color:#1b9e4b;border-width:4px}.no{border-color:#e0246f;border-style:dashed;border-width:4px}
+.row{display:flex;gap:8px}.grid{display:flex;flex-wrap:wrap;gap:4px}.grid button{width:40px;padding:6px 0;text-align:center}.done{background:var(--sky)}.cur{border-color:var(--pink)}
+progress{width:100%;accent-color:#e0246f}li{margin-bottom:6px}
+</style></head><body><header><b>GIFFY MINDS ACADEMY</b>RAISING GLOBAL LEADERS</header><main id="app"></main>
+<script>
+const CODE="GIFFY2", KEY="gm-b2-eng";
+const STORY="Ada has a small garden behind her house. Every morning, she waters her tomato plants before school. One Monday, she saw that the leaves were drooping. The soil was dry because she had forgotten to water them on Sunday. Ada gave them water, and by evening the leaves stood up again.";
+/* skill | question | correct~why | wrong~why (x4) */
+const RAW=`Comprehension|Where is Ada’s garden?|Behind her house~The first sentence says so.|Beside her house~Beside means next to.|Before her house~Before would mean in front.|Behind her school~It is by her house.|Inside her house~The story says behind.
+Comprehension|When does Ada usually water her plants?|Every morning before school~The story says this.|Every morning after school~She waters before school.|Every evening before bed~Evening is when they recovered.|Only on Mondays~She does it every morning.|Only on Sundays~She forgot on Sunday.
+Comprehension|Why were the leaves drooping?|The plants had no water on Sunday~Dry soil made them droop.|The plants had too much water~The soil was dry.|The plants had too much shade~Shade is not mentioned.|Ada had cut the leaves~No cutting happened.|The wind had broken them~Wind is not mentioned.
+Comprehension|In the story, “drooping” means…|hanging down~Later the leaves “stood up”.|falling off~They stayed on the plant.|turning brown~Colour is not mentioned.|growing tall~That is the opposite idea.|curling up~Drooping is bending downwards.
+Comprehension|What kind of girl does Ada seem to be?|Caring, though she can forget~She looks after her plants.|Lazy, and never helps~She works every morning.|Angry, and shouts a lot~Nothing shows anger.|Careless, and does not mind~She quickly helped them.|Shy, and hides away~Shyness is not shown.
+Vocabulary|Which word means the same as “happy”?|glad~Glad and happy mean the same.|sad~This is the opposite.|mad~Mad means angry.|bad~Bad means not good.|clad~Clad means dressed.
+Vocabulary|What is the opposite of “narrow”?|wide~Wide things have much space across.|thin~Thin is close to narrow.|short~The opposite of tall or long.|deep~The opposite of shallow.|small~The opposite of big.
+Vocabulary|A person who flies an aeroplane is a…|pilot~Pilots fly aeroplanes.|driver~Drivers drive cars.|sailor~Sailors work on ships.|porter~Porters carry bags.|rider~Riders ride bikes or horses.
+Lexis and structure|The book is ___ the table.|on~It rests on top.|in~A book cannot be inside a table.|at~At is for a point or time.|of~Of shows belonging.|an~An is not a position word.
+Lexis and structure|There are ___ oranges in the basket.|many~Oranges can be counted.|much~Much is for things like water.|a~A is for one thing.|an~An is for one thing.|every~Every takes a singular noun.
+Lexis and structure|Bola is taller ___ Emeka.|than~Than is used to compare.|then~Then means next.|that~That points to something.|them~Them means those people.|the~The cannot compare.
+Grammar|Yesterday, we ___ to the market.|went~Past of go.|go~This is present.|goes~Present, for he or she.|gone~Needs have or has.|going~Needs a helper verb.
+Grammar|She ___ milk every day.|drinks~She takes a verb ending in s.|drink~Used with I, we, they.|drinking~Needs is before it.|drunk~Needs has before it.|drank~Past, but “every day” is a habit.
+Grammar|One child, two ___.|children~This is the special plural.|childs~Not an English word.|childes~Not an English word.|childrens~Children is already plural.|child’s~This shows belonging.
+Parts of speech|Which word is a noun? “The goat runs fast.”|goat~It names an animal.|The~It is an article.|runs~It is an action.|fast~It tells how.|None of these words~Goat is a noun.
+Parts of speech|Which word is a verb? “The little boy jumps high.”|jumps~It is the action.|little~It describes the boy.|boy~It names a person.|high~It tells where or how.|The~It is an article.
+Parts of speech|Which word is an adjective? “Mum bought a red bag.”|red~It describes the bag.|Mum~A naming word.|bought~An action word.|bag~A naming word.|a~An article.
+Phonics and pronunciation|Which word rhymes with “cake”?|lake~Both end with the “ake” sound.|lack~Short a sound.|like~It has a long i sound.|look~It ends differently.|leak~It has an ee sound.
+Phonics and pronunciation|Which word begins with the same sound as “ship”?|shoe~Both begin with “sh”.|sip~Begins with s.|chip~Begins with ch.|zip~Begins with z.|hip~Begins with h.
+Phonics and pronunciation|Which word has a long “ee” sound?|sheep~The letters ee say a long sound.|ship~Short i.|shop~Short o.|shut~Short u.|shed~Short e.
+Spelling|Choose the correct spelling.|because~b-e-c-a-u-s-e.|becos~This copies the sound only.|becouse~It needs au, not ou.|becuase~The a comes before u.|becaus~The last e is missing.
+Spelling|Choose the correct spelling.|friend~i comes before e here.|freind~The e and i are swapped.|frend~The i is missing.|friand~It needs ie.|frined~The letters are mixed up.
+Spelling|Choose the correct spelling of the day.|Wednesday~It has a silent d.|Wensday~The silent d and an e are missing.|Wedesday~The n is missing.|Wednsday~The first e after n is missing.|Wendesday~The d and n are swapped.
+Punctuation and capitalisation|Which sentence is correct?|My sister lives in Lagos.~Capitals at the start and for the town, then a full stop.|my sister lives in Lagos.~The first letter needs a capital.|My sister lives in lagos.~Lagos needs a capital.|My Sister lives in Lagos.~Sister needs no capital here.|My sister lives in Lagos?~It is not a question.
+Punctuation and capitalisation|Which mark ends this? “Where is your bag”|?~It asks a question.|.~For statements.|!~For strong feeling.|,~For a pause inside a sentence.|’~For belonging or missing letters.
+Punctuation and capitalisation|Which sentence uses commas correctly?|I bought rice, beans and yam.~A comma separates items in a list.|I bought, rice beans and yam.~No comma after bought.|I bought rice beans, and yam.~Rice and beans need a comma between.|I, bought rice beans and yam.~No comma after I.|I bought rice beans and, yam.~No comma after and.
+Sentence construction|Arrange: ball / the / kicked / Tunde|Tunde kicked the ball.~Doer, action, then thing.|The ball kicked Tunde.~A ball cannot kick.|Tunde the ball kicked.~The verb is misplaced.|Kicked Tunde the ball.~It should start with the doer.|Tunde kicked ball the.~“The” comes before ball.
+Sentence construction|Which is a complete sentence?|The baby is sleeping.~It has a doer and a full action.|The sleeping baby.~It does not say what happens.|Is sleeping on the.~The doer and ending are missing.|Baby on the bed.~There is no verb.|When the baby sleeps.~The idea is unfinished.
+Guided writing|You are writing “My School”. Which is the best first sentence?|My school is called Bright Star School.~It introduces the topic.|Finally, we go home.~This belongs at the end.|I like eating rice.~It is off the topic.|Then we went there.~The reader does not know where.|That is why I left.~Nothing has been explained yet.
+Listening and speaking|Your teacher is speaking and you did not hear. What should you say?|Please, could you say that again?~It is clear and polite.|Say it again now.~It sounds rude.|What did you say, you?~It is impolite.|I am not listening.~It is disrespectful.|Keep quiet, please.~We do not say this to a speaker.`;
+const Q=RAW.split("\n").map((l,i)=>{const [s,q,...o]=l.split("|");const opts=o.map((x,j)=>{const [t,w]=x.split("~");return{t,w,c:!j}});const [c]=opts.splice(0,1);opts.splice((i*2+1)%5,0,c);return{s,q,o:opts}});
+const app=document.getElementById("app"),L="ABCDE";let st=null;
+const esc=t=>String(t).replace(/[&<>"]/g,c=>"&#"+c.charCodeAt(0)+";");
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+function home(){let old;try{old=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+app.innerHTML=`<div class="c"><label>Student name<input id="n"></label><label>Access code<input id="k"></label><label>Class<select><option>Basic 2</option></select></label><label>Subject<select><option>English Language</option></select></label><label>Assessment<select><option>Week 1 (30 questions)</option>${[2,3,4,5,6,7,8,9,10,11,12].map(w=>`<option disabled>${w==6?"Week 6 Midterm":w==12?"Week 12 Final":"Week "+w} (coming next)</option>`).join("")}</select></label><label>Mode<select id="m"><option value="p">Practice (answers shown)</option><option value="t">Test (answers at the end)</option></select></label><button class="p" id="go">Start quiz</button>${old?`<button id="re">Resume ${esc(old.n)}’s quiz</button>`:""}<p id="e" role="alert"></p></div>`;
+go.onclick=()=>{if(!n.value.trim()||k.value.trim().toUpperCase()!==CODE){e.textContent="Type your name and the correct access code.";return}st={n:n.value.trim(),m:m.value,a:{},i:0,end:false};save();draw()};
+if(old)re.onclick=()=>{st=old;const u=Q.findIndex((_,i)=>st.a[i]==null);if(u>=0)st.i=u;st.end?result():draw()}}
+const feedback=(x,a)=>{const r=x.o.findIndex(o=>o.c);return`<div class="c"><b>${a===r?"Well done!":"Not yet."} The answer is ${L[r]}: ${esc(x.o[r].t)}</b><p>${esc(x.o[r].w)}</p><ul>${x.o.map((o,j)=>o.c?"":`<li>${L[j]}: ${esc(o.w)}</li>`).join("")}</ul></div>`};
+function draw(){const i=st.i,x=Q[i],a=st.a[i],show=st.m=="p"&&a!=null,done=Object.keys(st.a).length;
+app.innerHTML=`<p>Question ${i+1} of ${Q.length} (${done} answered)</p><progress max="${Q.length}" value="${done}"></progress>${i<5?`<div class="c">${STORY}</div>`:""}<div class="c"><small>${x.s}</small><p><b>${esc(x.q)}</b></p>${x.o.map((o,j)=>`<button data-o="${j}" class="${show?(o.c?"ok":j===a?"no":""):j===a?"sel":""}" ${show?"disabled":""}>${L[j]}. ${esc(o.t)}</button>`).join("")}</div>${show?feedback(x,a):""}<div class="row"><button id="b" ${i?"":"disabled"}>Previous</button><button class="p" id="f">${i==Q.length-1?"Finish":"Next"}</button></div><p id="msg" role="alert"></p><div class="grid">${Q.map((_,j)=>`<button data-j="${j}" class="${st.a[j]!=null?"done":""} ${j==i?"cur":""}">${j+1}</button>`).join("")}</div>`;
+app.querySelectorAll("[data-o]").forEach(el=>el.onclick=()=>{st.a[i]=+el.dataset.o;save();draw()});
+const to=j=>{st.i=j;save();draw();scrollTo(0,0)};app.querySelectorAll("[data-j]").forEach(el=>el.onclick=()=>to(+el.dataset.j));
+b.onclick=()=>to(i-1);f.onclick=()=>{if(i<Q.length-1)return to(i+1);const u=Q.length-Object.keys(st.a).length;if(u&&!f.dataset.ok){f.dataset.ok=1;msg.textContent=u+" not answered. Tap Finish again to end.";return}st.end=true;save();result()}}
+function result(){const s=Q.filter((x,i)=>x.o[st.a[i]]?.c).length;
+app.innerHTML=`<div class="c"><h2>${esc(st.n)}, you scored ${s}/${Q.length} (${Math.round(s/Q.length*100)}%)</h2><p>Correct: ${s}. Wrong or missed: ${Q.length-s}.</p><button class="p" id="r">Restart</button></div>${Q.map((x,i)=>`<details class="c"><summary>${x.o[st.a[i]]?.c?"✔":"✘"} ${i+1}. ${esc(x.q)}</summary><p>Your answer: ${st.a[i]==null?"none":L[st.a[i]]}</p>${feedback(x,st.a[i])}</details>`).join("")}`;
+r.onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}home()};scrollTo(0,0)}
+home();
+</script></body></html>
